@@ -1,0 +1,14 @@
+*.fastq
+*.fastq.gz
+*.fq
+*.fq.gz
+*.bam
+*.sam
+*.pod5
+/data/
+/db/
+/results/
+/work/
+.nextflow*
+__pycache__/
+anexos/
