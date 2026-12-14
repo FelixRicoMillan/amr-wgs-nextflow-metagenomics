@@ -1,0 +1,66 @@
+# Paths are relative to the project root unless absolute paths are supplied.
+schema_version: 1
+
+# Layer 1: human host depletion.
+# Build index: minimap2 -x map-ont -d db/human/chm13v2.0.mmi db/human/chm13v2.0.fa
+human_host:
+  name: T2T-CHM13v2.0
+  fasta: db/human/chm13v2.0.fa
+  index: db/human/chm13v2.0.mmi
+  version: "2.0"
+
+# Layer 2: Kraken2 PlusPF 8 GB database.
+# Archive: k2_pluspf_08_GB_20261022.tar.gz
+kraken2:
+  database: db/kraken2/pluspf8
+  name: pluspf8
+  version: "2026-10-22"
+
+# Bracken estimates are exploratory for ONT long reads.
+bracken:
+  database: db/kraken2/pluspf8
+  read_length: 300
+  threshold: 10
+
+# Layer 2: configurable genome panel from NCBI RefSeq.
+# Local panel built on 2026-12-06; retain panel.tsv for accession provenance.
+# Build: python anexos/construir_panel.py
+panel:
+  fasta: db/panel/panel.fa
+  index: db/panel/panel.mmi
+
+# Layer 2: optional second-pass mapping against RefProk.
+# Local BLAST files dated 2026-11-30; official release date unverified.
+# Build indices and accession mapping (~254 GB): python3 anexos/construir_refprok.py
+refprok:
+  database: db/blast/refprok/ref_prok_rep_genomes
+  index_dir: db/blast/ref_prok_indices_minimap2
+  umbral_pct: 25
+
+# Layer 2: BLASTn database. Without this block, the panel database is used.
+blast:
+  database: db/blast/refprok/ref_prok_rep_genomes
+
+# Layer 2: optional Shigella/EIEC markers (ipaH and invasion plasmid genes).
+# Build from NCBI RefSeq: python anexos/construir_marcadores.py
+marcadores:
+  fasta: db/marcadores/marcadores.fa
+
+# Layer 3: optional species-to-reference FASTA mapping.
+# References can be supplied manually or shared through symbolic links.
+target_references: {}
+
+# Layer 4: AMRFinderPlus reference data, release directory 2026-08-07.1.
+# Confirm release using db/amr/version.txt.
+# Install the reference data in db/amr or link to an existing installation.
+# The isolate workflow itself is not required.
+amr:
+  fasta: db/amr/AMR_CDS.fa
+  catalog: db/amr/fam.tsv
+
+# Layer 5: mutation reference set derived from the panel and AMRFinderPlus.
+# Build: python3 anexos/construir_mutaciones.py --panel db/panel/panel.fa --amr db/amr --out db/mutaciones
+# Extend species by editing GRUPOS in anexos/construir_mutaciones.py and rebuilding.
+mutaciones:
+  genes: db/mutaciones/genes.fa
+  table: db/mutaciones/mutaciones.tsv

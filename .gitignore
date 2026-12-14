@@ -11,4 +11,9 @@
 /work/
 .nextflow*
 __pycache__/
-anexos/
+
+# Local R and Jupyter files
+.Rhistory
+.RData
+.ipynb_checkpoints/
+.jupyter/

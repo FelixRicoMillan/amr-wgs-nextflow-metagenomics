@@ -1,0 +1,21 @@
+# Create the environment: conda env create -f environment.yml
+#
+# Nextflow and Java must be installed separately.
+# Development environment:
+#   Nextflow 26.10.6
+#   OpenJDK 24.0.2-internal
+
+name: microbioma-wgs
+
+channels:
+  - conda-forge
+  - bioconda
+
+dependencies:
+  - python=3.11.13
+  - pyyaml=6.0.2
+  - minimap2=2.30
+  - kraken2=2.1.6
+  - bracken=3.0.1
+  - blast=2.16.0
+  - pytest=8.4.2

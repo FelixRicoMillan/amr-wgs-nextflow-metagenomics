@@ -1,0 +1,121 @@
+muestra	organismo	cfu	estado	resistencias
+1	Escherichia coli	1000	resistente	Ampicillin ; Ampicillin-sulbactam ; Amoxicillin/clavulanic acid ; Trimethoprim-sulfamethoxazole ; Ciprofloxacin ; Cefuroxime
+1	Morganella morganii	1000	resistente	Ampicillin ; Ampicillin-sulbactam ; Amoxicillin/clavulanic acid ; Ciprofloxacin ; Cefuroxime
+2	Citrobacter freundii	100000	resistente	Ampicillin ; Amoxicillin/clavulanic acid ; Cefpodoxime
+3	Morganella morganii	1000	resistente	Ampicillin ; Amoxicillin/clavulanic acid ; Fosfomycin ; Cefpodoxime
+3	Escherichia coli	1000	resistente	Cefuroxime
+3	Aerococcus sanguinicola	10000	sin_dato	
+3	Corynebacterium coyleae	100000	sin_dato	
+4	Escherichia coli	1000	resistente	Ampicillin ; Amoxicillin/clavulanic acid ; Trimethoprim ; Trimethoprim-sulfamethoxazole ; Cefpodoxime ; Cefuroxime ; Ciprofloxacin ; Piperacillin-tazobactam ; Cefotaxime ; Ceftazidime ; Cefuroxime axetil
+4	Providencia stuartii	1000	resistente	Ampicillin ; Amoxicillin/clavulanic acid ; Ciprofloxacin
+5	Escherichia coli	100000	resistente	Cefuroxime
+5	Escherichia coli	100000	sin_dato	
+5	Gram positive microflora	10000	sin_dato	
+6	Enterococus faecium	100000	resistente	Ampicillin ; Amoxicillin ; Ampicillin-sulbactam ; Ampicillin-Clavulanic acid ; Ciprofloxacin ; Piperacillin-tazobactam ; Imipenem
+7	Escherichia coli	100000	resistente	Cefuroxime
+7	Gram positive microflora	1000	sin_dato	
+9	Escherichia coli	1000000	resistente	Ampicillin ; Amoxicillin/clavulanic acid ; Trimethoprim ; Trimethoprim-sulfamethoxazole ; Cefuroxime ; Piperacillin-tazobactam ; Mecillinam
+10	Pseudomonas aeruginosa	1000000	resistente	Imipenem ; Cefepime ; Ceftazidime ; Piperacillin-tazobactam ; Ciprofloxacin (intermedio)
+10	Enterococcus faecalis	1000000	resistente	Meropenem ; Imipenem (intermedio)
+11	Citrobacter freundii complex	10000000	resistente	Ampicillin ; Amoxicillin/clavulanic acid ; Cefpodoxime
+12	Escherichia coli	100000	resistente	Trimethoprim ; Trimethoprim-sulfamethoxazole (intermedio)
+13	Enterococus faecium	1000000	resistente	Vancomycin ; Ampicillin ; Amoxicillin ; Ampicillin-sulbactam ; Amoxicillin/clavulanic acid ; Ciprofloxacin ; Piperacillin-tazobactam ; Imipenem ; Meropenem
+14	Micrococcus luteus	10000	sin_dato	
+14	Staphylococcus haemolyticus	10000	sin_dato	
+15	Escherichia coli	1000	resistente	Ampicillin ; Cefuroxime (intermedio)
+16	Staphylococcus haemolyticus	100000	resistente	Flucloxacillin ; Erythromycin ; Clindamycin ; Ampicillin-sulbactam ; Amoxicillin/clavulanic acid ; Fosfomycin ; Tetracycline ; Gentamicin ; Trimethoprim-sulfamethoxazole ; Cefazolin ; Cefuroxime ; Levofloxacin ; Piperacillin-tazobactam ; Ceftazidime ; Fusidic acid
+17	Escherichia coli	1000000	resistente	Ampicillin ; Ciprofloxacin ; Cefuroxime
+19	Klebsiella oxytoca	100000	sin_dato	
+20	Aerococcus urinae	10000000	sin_dato	
+21	Enterococcus faecalis	10000	sin_dato	
+22	Enterococcus faecalis	100000	resistente	Imipenem (intermedio) ; Meropenem (intermedio)
+23	Escherichia coli	10000000	resistente	Trimethoprim ; Cefuroxime ; Ciprofloxacin
+23	Morganella morganii	1000000	resistente	Ampicillin ; Amoxicillin/clavulanic acid ; Fosfomycin ; Cefpodoxime
+23	Enterococcus faecalis	1000000	resistente	Meropenem
+24	Escherichia coli	1000	sin_dato	
+25	Klebsiella pneumoniae	10000000	resistente	Ampicillin ; Amoxicillin/clavulanic acid ; Fosfomycin ; Cefpodoxime ; Trimethoprim ; Trimethoprim-sulfamethoxazole ; Piperacillin-tazobactam ; Cefotaxime ; Ceftazidime ; Cefuroxime axetil
+26	Escherichia coli	100000	resistente	Ampicillin ; Amoxicillin/clavulanic acid ; Cefuroxime
+26	Enterococcus faecalis	100000	resistente	Meropenem
+27	Escherichia coli	1000000	resistente	Ampicillin ; Amoxicillin/clavulanic acid ; Trimethoprim ; Trimethoprim-sulfamethoxazole ; Cefuroxime ; Mecillinam
+28	No pathogen detected	-	sin_dato	
+29	Aerococcus urinae	1000000	sensible	
+29	Escherichia coli	10000000	resistente	Ampicillin ; Amoxicillin/clavulanic acid ; Trimethoprim ; Trimethoprim-sulfamethoxazole ; Cefpodoxime ; Cefuroxime ; Ciprofloxacin ; Cefuroxime
+30	No pathogen detected	-	sin_dato	
+31	Streptococcus agalactiae	< 1000	sin_dato	
+31	Escherichia coli	10000000	resistente	Trimethoprim ; Trimethoprim-sulfamethoxazole ; Cefuroxime
+32	Enterococcus faecalis	1000	sin_dato	
+32	Staphylococcus haemolyticus	1000	sin_dato	
+32	Enterobacter cloacae complex	< 1000	sin_dato	
+34	Escherichia coli	10000000	sensible	
+34	Streptococcus anginosus	100000	sin_dato	
+35	Citrobacter koseri	-	resistente	Ampicillin ; Cefuroxime
+36	Gram positive microflora	1000	sin_dato	
+37	Escherichia coli	1000000	resistente	Ampicillin ; Amoxicillin ; Trimethoprim ; Trimethoprim-sulfamethoxazole ; Cefpodoxime ; Cefuroxime ; Cefuroxime axetil ; Cefotaxime ; Ceftriaxone ; Ceftazidime ; Ciprofloxacin ; Piperacillin-tazobactam
+38	No pathogen detected	-	sin_dato	
+39	Gram positive microflora	1000	sin_dato	
+40	Serratia marcescens	100000	sensible	
+40	Streptococcus anginosus	1000000	resistente	Ampicillin
+41	Proteus mirabilis	1000000	resistente	Ampicillin
+41	Klebsiella pneumoniae	1000000	resistente	Ampicillin ; Amoxicillin/clavulanic acid ; Cefuroxime ; Cefuroxime axetil
+42	No pathogen detected	-	sin_dato	
+43	Escherichia coli	100000	resistente	Ampicillin ; Amoxicillin/clavulanic acid
+44	Aerococcus urinae	100000	sensible	
+45	Pseudomonas aeruginosa	1000000	resistente	Trimethoprim-sulfamethoxazole
+46	Enterococcus faecalis	1000000	resistente	Meropenem
+47	No pathogen detected	-	sin_dato	
+48	Gram negative mixed flora	<1000	sin_dato	
+49	No pathogen detected	-	sin_dato	
+50	Citrobacter koseri	Not determined	resistente	Ampicillin ; Cefuroxime
+51	No pathogen detected	-	sin_dato	
+52	No pathogen detected	-	sin_dato	
+53	Enterococcus faecalis	1000000	resistente	Meropenem
+53	Escherichia coli	100000	resistente	Ampicillin ; Amoxicillin/clavulanic acid ; Trimethoprim ; Trimethoprim-sulfamethoxazole ; Mecillinam ; Piperacillin-tazobactam
+53	Acinetobacter pittii	100000	sensible	
+54	Klebsiella pneumoniae	1000000	resistente	Ampicillin
+54	Escherichia coli	100000	sensible	
+55	Escherichia coli	10000000	resistente	Ampicillin ; Ciprofloxacin
+56	Aerococcus urinae	100000	resistente	Ampicillin ; Amoxicillin/clavulanic acid ; Trimethoprim ; Trimethoprim-sulfamethoxazole ; Cefpodoxime ; Ciprofloxacin
+56	Enterococcus faecalis	1000000	resistente	Meropenem
+56	Morganella morganii	1000	sensible	
+57	Streptococcus anginosus	1000000	resistente	Tetracycline
+57	Staphylococcus epidermidis	1000000	resistente	Flucloxacillin ; Erythromycin ; Ampicillin-sulbactam ; Amoxicillin/clavulanic acid ; Tetracycline ; Cefazolin ; Cefuroxime ; Ceftazidime ; Levofloxacin ; Piperacillin-tazobactam ; Fusidic acid
+58	No pathogen detected	-	sin_dato	
+59	Enterococcus faecalis	10000000	resistente	Meropenem
+59	Klebsiella oxytoca	10000000	resistente	Ampicillin
+59	Morganella morganii	10000000	resistente	Ampicillin ; Ampicillin-sulbactam ; Amoxicillin/clavulanic acid ; Cefuroxime
+59	Proteus vulgaris	10000000	resistente	Ampicillin ; Cefuroxime
+60	Escherichia coli	1000000	resistente	Ampicillin
+61	Enterococcus faecalis	1000000	resistente	Meropenem
+62	Enterococcus faecalis	1000000	resistente	Meropenem
+62	Escherichia coli	1000000	resistente	Ampicillin ; Amoxicillin/clavulanic acid ; Trimethoprim ; Trimethoprim-sulfamethoxazole
+63	Stenotrophomonas maltophilia	Not determined	sin_dato	
+64	Serratia liquefaciens	1000000	resistente	Ampicillin ; Amoxicillin/clavulanic acid
+65	Enterococcus faecalis	1000000	resistente	Meropenem
+66	Klebsiella oxytoca	1000000	resistente	Ampicillin
+66	Pseudomonas aeruginosa	100000	resistente	Trimethoprim-sulfamethoxazole ; Imipenem ; Meropenem
+67	Escherichia coli	1000000	sensible	
+68	Enterococcus faecalis	1000000	resistente	Meropenem
+68	Escherichia coli	1000000	resistente	Ampicillin ; Amoxicillin/clavulanic acid ; Trimethoprim ; Trimethoprim-sulfamethoxazole ; Cefpodoxime ; Cefuroxime ; Cefuroxime axetil ; Ciprofloxacin
+69	Aerococcus urinae	100000	sin_dato	
+69	Enterococcus faecalis	100000	resistente	Meropenem
+69	Escherichia coli	100000	resistente	Ampicillin ; Amoxicillin/clavulanic acid
+70	Citrobacter koseri	1000000	resistente	Ampicillin
+71	Escherichia coli	1000000	sensible	
+72	Klebsiella variicola	1000000	resistente	Ampicillin
+72	Stenotrophomonas maltophilia	10000	sensible	
+73	Enterococcus faecalis	10000	sensible	
+73	Klebsiella variicola	10000	resistente	Ampicillin
+73	Acinetobacter pittii	10000	sensible	
+73	Streptococcus sp.	10000	sensible	
+74	Enterococcus faecalis	1000000	resistente	Meropenem
+75	Klebsiella pneumoniae	10000000	resistente	Ampicillin ; Trimethoprim ; Trimethoprim-sulfamethoxazole ; Ciprofloxacin
+75	Proteus mirabilis	10000000	resistente	Ampicillin ; Amoxicillin ; Ciprofloxacin
+76	Proteus mirabilis	10000000	sin_dato	
+76	Serratia marcescens	10000000	resistente	Ampicillin ; Amoxicillin ; Ampicillin-sulbactam ; Amoxicillin/clavulanic acid ; Cefuroxime
+77	Klebsiella pneumoniae	10000000	sensible	
+78	No pathogen detected	Not determined	sin_dato	
+79	Escherichia coli	10000000	resistente	Ampicillin ; Amoxicillin/clavulanic acid
+80	Escherichia coli	1000	resistente	Ampicillin ; Amoxicillin/clavulanic acid ; Trimethoprim ; Trimethoprim-sulfamethoxazole ; Cefpodoxime ; Cefuroxime ; Cefuroxime axetil
+80	Proteus mirabilis	10000000	resistente	Trimethoprim ; Trimethoprim-sulfamethoxazole ; Ciprofloxacin
+81	Klebsiella pneumoniae	1000000	resistente	Ampicillin ; Amoxicillin
+81	Enterococcus faecium	1000000	resistente	Ampicillin ; Amoxicillin ; Ampicillin-sulbactam ; Amoxicillin/clavulanic acid ; Ciprofloxacin ; Piperacillin-tazobactam ; Imipenem ; Meropenem

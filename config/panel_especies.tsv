@@ -1,0 +1,91 @@
+especie	grupo	cepa	origen	fuente
+Escherichia coli	uropatogeno		actual	
+Escherichia coli	uropatogeno	CFT073	actual	
+Escherichia coli	uropatogeno	UTI89	actual	
+Escherichia coli	uropatogeno	EC958|NCTC13441	actual	
+Escherichia coli	uropatogeno	UMN026	actual	
+Escherichia coli	uropatogeno	IAI1	actual	
+Escherichia coli	uropatogeno	Sakai	actual	
+Klebsiella pneumoniae	uropatogeno		actual	
+Klebsiella oxytoca	uropatogeno		actual	
+Klebsiella variicola	uropatogeno		actual	
+Klebsiella aerogenes	uropatogeno		actual	
+Enterobacter cloacae	uropatogeno		actual	
+Citrobacter freundii	uropatogeno		actual	
+Citrobacter koseri	uropatogeno		actual	
+Proteus mirabilis	uropatogeno		actual	
+Proteus vulgaris	uropatogeno		actual	
+Morganella morganii	uropatogeno		actual	
+Providencia stuartii	uropatogeno		actual	
+Serratia marcescens	uropatogeno		actual	
+Pseudomonas aeruginosa	uropatogeno		actual	
+Acinetobacter baumannii	uropatogeno		actual	
+Stenotrophomonas maltophilia	uropatogeno		actual	
+Staphylococcus aureus	uropatogeno		actual	
+Staphylococcus epidermidis	uropatogeno		actual	
+Staphylococcus haemolyticus	uropatogeno		actual	
+Staphylococcus saprophyticus	uropatogeno		actual	
+Enterococcus faecalis	uropatogeno		actual	
+Enterococcus faecium	uropatogeno		actual	
+Streptococcus agalactiae	uropatogeno		actual	
+Streptococcus anginosus	uropatogeno		actual	
+Aerococcus urinae	uropatogeno		actual	
+Actinotignum schaalii	uropatogeno		actual	
+Corynebacterium striatum	uropatogeno		actual	
+Escherichia albertii	hermana de E. coli		actual	
+Escherichia fergusonii	hermana de E. coli		actual	
+Shigella flexneri	hermana de E. coli		actual	
+Shigella sonnei	hermana de E. coli		actual	
+Shigella dysenteriae	hermana de E. coli		actual	
+Shigella boydii	hermana de E. coli		actual	
+Salmonella enterica	hermana de E. coli		actual	
+Cutibacterium acnes	flora		actual	
+Micrococcus luteus	flora		actual	
+Lactobacillus crispatus	flora urogenital		actual	
+Lactobacillus iners	flora urogenital		actual	
+Gardnerella vaginalis	flora urogenital		actual	
+Veillonella parvula	flora		actual	
+Streptococcus pneumoniae	respiratorio		actual	
+Streptococcus pyogenes	respiratorio		actual	
+Haemophilus influenzae	respiratorio		actual	
+Moraxella catarrhalis	respiratorio		actual	
+Mycobacterium tuberculosis	respiratorio		actual	
+Corynebacterium urealyticum	uropatogeno		A	Kline y Lewis 2016 (PMC4888879)
+Actinotignum urinale	uropatogeno		A	Kline y Lewis 2016 (PMC4888879)
+Acinetobacter pittii	uropatogeno		B	falsa ausencia observada en PRJEB83412
+Corynebacterium nuruki	flora		B	falsa ausencia observada en PRJEB83412
+Corynebacterium coyleae	flora		B	falsa ausencia observada en PRJEB83412
+Campylobacter ureolyticus	flora urogenital		B	falsa ausencia observada en PRJEB83412
+Lactobacillus delbrueckii	flora urogenital		B	falsa ausencia observada en PRJEB83412
+Klebsiella quasipneumoniae	uropatogeno		C	pariente de K. pneumoniae
+Klebsiella michiganensis	uropatogeno		C	pariente de K. oxytoca
+Klebsiella grimontii	uropatogeno		C	pariente de K. oxytoca
+Enterobacter hormaechei	uropatogeno		C	pariente de E. cloacae
+Enterobacter kobei	uropatogeno		C	pariente de E. cloacae
+Acinetobacter nosocomialis	uropatogeno		C	pariente de A. baumannii
+Streptococcus intermedius	uropatogeno		C	pariente de S. anginosus
+Streptococcus constellatus	uropatogeno		C	pariente de S. anginosus
+Streptococcus mitis	flora		C	pariente de S. pneumoniae
+Streptococcus oralis	flora		C	pariente de S. pneumoniae
+Proteus penneri	uropatogeno		C	pariente de P. mirabilis y P. vulgaris
+Staphylococcus hominis	flora		C	pariente de S. epidermidis
+Enterococcus gallinarum	uropatogeno		C	pariente de E. faecalis y E. faecium
+Enterococcus casseliflavus	uropatogeno		C	pariente de E. faecalis y E. faecium
+Corynebacterium riegelii	uropatogeno		C	pariente de C. striatum
+Corynebacterium amycolatum	flora		C	pariente de C. striatum
+Corynebacterium glucuronolyticum	uropatogeno		C	pariente de C. striatum
+Corynebacterium aurimucosum	flora		C	pariente de C. striatum
+Ureaplasma urealyticum	uropatogeno		C	pariente de U. parvum
+Ureaplasma parvum	uropatogeno		C	pariente de U. urealyticum
+Escherichia coli	uropatogeno	MS10858|AVS0096	C	linaje ExPEC emergente (B2), pendiente de elegir cepa
+Escherichia coli	uropatogeno	EC6868	C	linaje ExPEC frecuente (D), pendiente de elegir cepa
+Candida albicans	levadura		levadura	lista del usuario
+Lodderomyces parapsilosis	levadura		levadura	lista del usuario
+Pichia kudriavzevii	levadura		levadura	lista del usuario
+Clavispora lusitaniae	levadura		levadura	lista del usuario
+Meyerozyma guilliermondii	levadura		levadura	lista del usuario
+Nakaseomyces glabratus	levadura		levadura	propuesta de Claude, sin fuente verificada
+Candida tropicalis	levadura		levadura	propuesta de Claude, sin fuente verificada
+Candida dubliniensis	levadura		levadura	propuesta de Claude, sin fuente verificada
+Candidozyma auris	levadura		levadura	propuesta de Claude, sin fuente verificada
+Lodderomyces orthopsilosis	levadura		levadura	propuesta de Claude, sin fuente verificada
